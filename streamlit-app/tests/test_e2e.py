@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pytest
 from unittest.mock import patch
 from streamlit.testing.v1 import AppTest
@@ -14,7 +16,7 @@ PATCH_TARGET = "core.chain.run_collecting"
 
 
 def make_app():
-    return AppTest.from_file("app.py")
+    return AppTest.from_file(Path(__file__).parents[1] / "app.py")
 
 
 # T8-01

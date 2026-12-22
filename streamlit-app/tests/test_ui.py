@@ -1,9 +1,11 @@
+from pathlib import Path
+
 import pytest
 from streamlit.testing.v1 import AppTest
 from models.schema import ChatMessage, RAGResponse
 
-STUB_APP_PATH = "tests/ui_stub_app.py"
-ERROR_STUB_APP_PATH = "tests/ui_error_stub_app.py"
+STUB_APP_PATH = Path(__file__).parent / "ui_stub_app.py"
+ERROR_STUB_APP_PATH = Path(__file__).parent / "ui_error_stub_app.py"
 
 
 # T7-01
